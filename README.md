@@ -25,7 +25,3 @@ Repository dedicated to my journey learning **Java**, containing exercises, stud
 ## 🎯 Goal
 
 Improve my programming skills and build a strong foundation in software development using Java and Object-Oriented Programming.
-
----
-
-Made by Gustavo Andrade
